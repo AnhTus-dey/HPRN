@@ -1,0 +1,32 @@
+{
+  "best_test_acc_from_tuning": 0.6577333456277847,
+  "test_acc_600_episodes": 0.6228000130752722,
+  "avg_reasoning_steps": 5.0,
+  "best_params": {
+    "lr_main": 0.0007861545878363953,
+    "lr_backbone": 0.00014904386528772254,
+    "d_coarse": 128,
+    "d_fine": 128,
+    "tau": 0.09567994901238593,
+    "lambda_mix": 0.3218509738401057,
+    "k_max": 4,
+    "loss_div": 0.02396010337153633,
+    "loss_ortho": 0.05,
+    "loss_align": 0.5,
+    "n_episodes": 500
+  },
+  "best_params_modifications": {
+    "lr_main": "\u00f7 1.27",
+    "lr_backbone": "\u00d7 1.49",
+    "d_coarse": "\u00d7 2.00",
+    "d_fine": "\u00d7 2.00",
+    "tau": "\u00f7 1.05",
+    "lambda_mix": "\u00f7 1.55",
+    "k_max": "default",
+    "loss_div": "\u00f7 2.09",
+    "loss_ortho": "\u00d7 1.67",
+    "loss_align": "\u00f7 2.00",
+    "n_episodes": "\u00d7 2.50"
+  },
+  "timestamp": "2025-12-03 10:10:51.994367"
+}

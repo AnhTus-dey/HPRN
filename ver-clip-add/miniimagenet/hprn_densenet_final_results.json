@@ -1,0 +1,35 @@
+{
+  "best_val_acc": 0.6906666803359985,
+  "best_test_acc_from_trials": 0.6738666790723801,
+  "test_acc_600_episodes": 0.6469111257046462,
+  "avg_reasoning_steps": 5.0,
+  "best_val_params": {
+    "lr_main": 0.0012176317724415105,
+    "lr_backbone": 5e-05,
+    "d_coarse": 128,
+    "d_fine": 128,
+    "tau": 0.11279468578671559,
+    "lambda_mix": 0.3,
+    "k_max": 5,
+    "loss_div": 0.014440235118689668,
+    "loss_ortho": 0.01,
+    "loss_align": 2.0,
+    "n_episodes": 250
+  },
+  "best_test_params": {
+    "lr_main": 0.001686013345024307,
+    "lr_backbone": 6.995350812765115e-05,
+    "d_coarse": 128,
+    "d_fine": 128,
+    "tau": 0.11540011372814445,
+    "lambda_mix": 0.4178486358374357,
+    "k_max": 4,
+    "loss_div": 0.04672950513899797,
+    "loss_ortho": 0.015552754700183868,
+    "loss_align": 0.5709206014871597,
+    "n_episodes": 200
+  },
+  "backbone": "DenseNet121",
+  "feature_dim": 1024,
+  "timestamp": "2025-12-14 00:45:56.154521"
+}

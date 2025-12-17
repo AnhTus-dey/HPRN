@@ -1,0 +1,57 @@
+{
+  "best_val_accuracy": 0.6424000155925751,
+  "final_test_accuracy": 0.6189866800904273,
+  "avg_reasoning_steps": 5.0,
+  "best_params_used": {
+    "lr_main": 0.0007874015748031496,
+    "lr_backbone": 0.00014900000000000002,
+    "d_coarse": 128,
+    "d_fine": 128,
+    "tau": 0.09523809523809523,
+    "lambda_mix": 0.3225806451612903,
+    "k_max": 4,
+    "loss_div": 0.02392344497607656,
+    "loss_ortho": 0.0501,
+    "loss_align": 0.5,
+    "n_episodes": 500
+  },
+  "training_config": {
+    "n_epochs": 5,
+    "n_episodes": 500,
+    "scheduler": "OneCycleLR",
+    "val_episodes": 50
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.01565957903862,
+      "train_acc": 0.6269600149393082,
+      "val_acc": 0.5941333484649658
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7675185946822166,
+      "train_acc": 0.7278666823506356,
+      "val_acc": 0.5714666801691055
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6876853407919407,
+      "train_acc": 0.7607466829419136,
+      "val_acc": 0.6424000155925751
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6152301261425018,
+      "train_acc": 0.7915466843247414,
+      "val_acc": 0.6114666783809661
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5630935504883527,
+      "train_acc": 0.8078400204181672,
+      "val_acc": 0.6117333459854126
+    }
+  ],
+  "timestamp": "2025-12-03 21:15:54.817112"
+}

@@ -1,0 +1,18 @@
+{
+  "lr_main": 0.0008620689655172415,
+  "lr_backbone": 5e-05,
+  "d_coarse": 128.0,
+  "d_fine": 128.0,
+  "tau": 0.09090909090909091,
+  "lambda_mix": 0.56,
+  "k_max": 4,
+  "loss_div": 0.1,
+  "loss_ortho": 0.0393,
+  "loss_align": 0.5,
+  "n_episodes": 250.0,
+  "n_epochs": 80,
+  "n_val_episodes": 600,
+  "n_test_episodes": 10000,
+  "device": "cuda",
+  "seed": 42
+}

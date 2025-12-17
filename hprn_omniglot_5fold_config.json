@@ -1,0 +1,8 @@
+{
+  "best_mean_acc": 0,
+  "best_std_acc": NaN,
+  "best_fold_accs": [],
+  "best_params": null,
+  "all_trials": [],
+  "timestamp": "2025-12-10 17:33:33.709067"
+}

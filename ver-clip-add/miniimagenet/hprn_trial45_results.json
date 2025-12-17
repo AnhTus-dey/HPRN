@@ -1,0 +1,22 @@
+{
+  "trial": 45,
+  "params": {
+    "lr_main": 0.0008959259623037926,
+    "lr_backbone": 0.0004999999999999999,
+    "d_coarse": 64,
+    "d_fine": 128,
+    "tau": 0.08,
+    "lambda_mix": 0.3,
+    "k_max": 3,
+    "loss_div": 0.01,
+    "loss_ortho": 0.01,
+    "loss_align": 0.5,
+    "n_episodes": 200
+  },
+  "best_val_acc": 0.6577333492040635,
+  "best_test_acc": 0.6368000128865242,
+  "final_test_acc_600ep": 0.620755569289128,
+  "avg_reasoning_steps": 4.0,
+  "improvement_over_trial18": 0.19555692891279897,
+  "model_path": "hprn_trial45_best.pth"
+}

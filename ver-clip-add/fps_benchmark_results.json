@@ -1,0 +1,57 @@
+{
+  "baseline": {
+    "few_shot": {
+      "fps": 66.96259219009437,
+      "latency_mean": 14.933711006306112,
+      "latency_std": 2.515182685429279,
+      "latency_p50": 14.068250020500273,
+      "latency_p95": 20.55450996849686,
+      "latency_p99": 23.792191009270027,
+      "breakdown": {
+        "feature_extraction_support": 16.210800036787987,
+        "feature_extraction_query": 11.717900051735342,
+        "prototype_computation": 10.453199967741966,
+        "prototype_matching": 3.9063000585883856,
+        "reasoning": 6.00940000731498
+      }
+    },
+    "memory": {
+      "peak_mb": 522.7958984375,
+      "allocated_mb": 493.74462890625
+    }
+  },
+  "textaware": {
+    "few_shot": {
+      "fps": 52.432632993804155,
+      "latency_mean": 19.072091995039955,
+      "latency_std": 6.444729991807559,
+      "latency_p50": 17.398750002030283,
+      "latency_p95": 27.54371000337414,
+      "latency_p99": 46.54337498941463,
+      "breakdown": {
+        "feature_extraction_support": 4.134299932047725,
+        "feature_extraction_query": 5.993500002659857,
+        "prototype_computation": 3.662099945358932,
+        "prototype_matching": 1.5781999099999666,
+        "reasoning": 4.1946000419557095
+      }
+    },
+    "memory": {
+      "peak_mb": 522.80078125,
+      "allocated_mb": 493.74951171875
+    }
+  },
+  "config": {
+    "n_way": 5,
+    "k_shot": 1,
+    "n_query": 15,
+    "n_iterations": 100,
+    "warmup": 10
+  },
+  "conclusion": {
+    "fps_ratio": 0.7830137884291821,
+    "latency_overhead_pct": 27.711671847582387,
+    "memory_overhead_mb": 0.0048828125,
+    "memory_overhead_pct": 0.00093398064418513
+  }
+}

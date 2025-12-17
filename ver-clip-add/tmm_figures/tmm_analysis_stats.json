@@ -1,0 +1,72 @@
+{
+  "semantic_rules": {
+    "top_rules": [
+      7,
+      56,
+      14,
+      10,
+      53,
+      60,
+      61,
+      33,
+      31,
+      28
+    ],
+    "correlations": [
+      0.14646331102890103,
+      0.12850601279257867,
+      -0.1018036141601727,
+      0.1003068731477764,
+      0.09882889866765486,
+      -0.09120463717509578,
+      -0.08601137892636568,
+      -0.08581926886373599,
+      0.07402674980554115,
+      -0.07265849379643731
+    ],
+    "frequencies": [
+      0.23933333158493042,
+      0.1350666731595993,
+      0.9618666768074036,
+      0.1363999992609024,
+      0.5224000215530396,
+      0.9000666737556458,
+      0.9733999967575073,
+      0.6546666622161865,
+      0.10273333638906479,
+      0.5649333596229553
+    ],
+    "semantics": {
+      "7": "Facial features detected (sparse positive)",
+      "56": "Facial features detected (sparse positive)",
+      "14": "Cluttered background (ubiquitous negative)",
+      "10": "Facial features detected (sparse positive)",
+      "53": "Mid-level shape features",
+      "60": "Mid-level shape features",
+      "61": "Mid-level shape features",
+      "33": "Mid-level shape features",
+      "31": "Mid-level shape features",
+      "28": "Mid-level shape features"
+    },
+    "n_active": 37,
+    "n_discriminative": 4
+  },
+  "failure_comparison": {
+    "success_case": {
+      "correct": true,
+      "proto_pred": 1,
+      "reason_pred": 1
+    },
+    "failure_case": {
+      "correct": false,
+      "proto_pred": 3,
+      "reason_pred": 4
+    }
+  },
+  "trajectory": {
+    "n_steps": 6,
+    "uncertainty_drop": 0.02009570598602295,
+    "correct": true,
+    "confidence": 0.6224177479743958
+  }
+}
